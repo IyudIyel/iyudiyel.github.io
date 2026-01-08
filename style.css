@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    margin: 0rem;
+    overflow-x: hidden;
+    background-color: #111111;
+    color: white;
+}
+
+/* Header */
+
+header{
+    margin-top: 0px;
+    margin-left: 0px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.5rem 5%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 10px rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+/* Logo Adhyoda */
+ 
+.my-logo{
+    font-size: 3rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.5s ease;
+    background: linear-gradient(
+        270deg,
+        #b939eb,
+        #ff00b3,
+        #7d39eb
+    );
+    background-size: 600% 600%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientMove 5s ease infinite;
+}
+
+.my-logo:hover{
+    transform: scale(1.1);
+}
+
+/* Navigation Bar */
+
+nav a{
+    font-size: 1.8rem;
+    color: white;
+    margin-left: 3rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover{
+    color: #b939eb;
+}
+
+nav a.active{
+    color: #b939eb;
+    border-bottom: 2px solid #b939eb;
+    transform: scale(1.1);
+}
+
+section{
+    min-height: 100vh;
+    padding: 10rem 9% 2rem;
+}
+
+/* Home Section */
+
+.home-img{
+    border-radius: 50%;
+}
+
+.home-img img{
+    position: relative;
+    width: 25vw;
+    box-shadow: 0 0 25px solid #7d39eb;
+    cursor: pointer;
+    transition: 0.2s linear;
+}
+
+.home-img img:hover{
+    transform: scale(1.05) translateY(-5px);
+}
+
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+}
+
+.home .home-content h1{
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.my-name{
+    display: inline-block;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+
+    background: linear-gradient(
+        90deg,
+        #ff00cc,
+        #00fff2,
+        #ff00cc
+    );
+    background-size: 300% 300%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation:
+        neonGradient 6s linear infinite,
+        neonGlow 1.8s ease-in-out infinite;
+}
+
+.home-content h3{
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.home-content p{
+    font-size: 1.6rem;
+}
+
+/* Social Media dan Button */
+
+.social-icons a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background-color: transparent;
+    border: 0.2rem solid #b939eb;
+    font-size: 2rem;
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem 0;
+    transition: 0.3s ease;
+    color: #b939eb;
+}
+
+.social-icons a:hover{
+    color: black;
+    transform: scale(1.3) translateY(-5px);
+    background-color: #b939eb;
+    box-shadow: 0  0 25px #b939eb;
+}
+
+.btn{
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color: #b939eb;
+    letter-spacing: 0.3rem;
+    font-weight: 600;
+    border: 2px solid #b939eb;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.btn:hover{
+    transform: scale(1.1) translateY(-3px);
+    background-color: #b939eb;
+    color: black;
+    box-shadow: 0 0 25px #b939eb;
+}
+
+/* Image Track Section */
+
+.image-track {
+  display: flex;
+  gap: 4vmin;
+  position: absolute;
+  left: 50%;
+  top: 150%;
+  transform: translate(0%, -50%); 
+  user-select: none; /* -- Prevent image highlighting -- */
+}
+
+.image-track > .image {
+  width: 40vmin;
+  height: 56vmin;
+  object-fit: cover;
+  object-position: 100% center;
+}
+
+/* Keyframes Animasi Logo dan Nama*/    
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes neonGradient {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+@keyframes neonGlow {
+    0%, 100% {
+        text-shadow:
+            0 0 4px rgba(255, 0, 204, 0.6),
+            0 0 10px rgba(0, 255, 255, 0.4),
+            0 0 20px rgba(255, 0, 204, 0.2);
+    }
+    50% {
+        text-shadow:
+            0 0 8px rgba(255, 0, 204, 0.9),
+            0 0 18px rgba(0, 255, 255, 0.8),
+            0 0 35px rgba(255, 0, 204, 0.6),
+            0 0 60px rgba(0, 255, 255, 0.4);
+    }
+}
+
+/* Keyframes animasi Profesi (mesin ketik) */
+
+@keyframes cursor{
+    to{
+        border-left: 3px solid #b939eb;
+    }
+}
+
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+    20% {
+        width: 100%;
+    }
+    40% {
+        width: 0;
+    }
+    60% {
+        width: 100%;
+    }
+    80% {
+        width: 0;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+@keyframes words{
+    0%, 20%{
+        content: "Student";
+    }
+    21%, 40%{
+        content: "Designer";
+    }
+    41%, 60%{
+        content: "Musician";
+    }
+    61%, 80%{
+        content: "Artist";
+    }
+    81%, 100%{
+        content: "Content Creator";
+    }
+}
+
+/* Media (HP dsb) */
+
+@media (max-width: 1000px){
+    .home{
+        gap: 4rem;
+    }
+}
+
+@media(max-width:995px){
+    .home{
+        flex-direction: column;
+        margin: 5rem 4rem;
+    }
+
+    .home .home-content h3{
+        font-size: 2.5rem;
+    }
+
+    .home-content h1{
+        font-size: 5rem;
+    }
+
+    .home-img img{
+        width: 70vw;
+        margin-top: 4rem;
+    }
+}
+
+@media(max-width:995px){
+    nav{
+        position: absolute;
+        display: none;
+        top: 0;
+        right: 0;
+        width: 40%;
+        border-left: 3px solid #b74b4b;
+        border-bottom: 3px solid #b74b4b;
+        border-bottom-left-radius: 2rem;
+        padding: 1rem solid;
+        background-color: #161616;
+        border-top: 0.1rem solid rgba(0,0,0,0.1);
+    }
+
+    nav.active{
+        display: block;
+    }
+
+    nav a{
+        display: block;
+        font-size: 2rem;
+        margin: 3rem 0;
+    }
+
+    nav a:hover,
+    nav a.active{
+        padding: 1rem;
+        border-radius: 0.5rem;
+        border-bottom: 0.5rem solid #b74b4b;
+    }
+}
